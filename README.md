@@ -1,10 +1,10 @@
 <div align="center">
 
-# 🔐 nodeAuth
+# 🔐 Lemos Lab · Auth JWT
 
-**API REST Profissional em Node.js para Autenticação JWT**
+**Autenticação completa em Node.js: access + refresh token, testes e CI em cada commit.**
 
-[![CI](https://github.com/mayconlemosCloud/nodeAuth/actions/workflows/ci.yml/badge.svg)](https://github.com/mayconlemosCloud/nodeAuth/actions/workflows/ci.yml)
+[![CI](https://github.com/mayconlemosCloud/lemos-lab-auth-jwt/actions/workflows/ci.yml/badge.svg)](https://github.com/mayconlemosCloud/lemos-lab-auth-jwt/actions/workflows/ci.yml)
 ![Node.js](https://img.shields.io/badge/Node.js-18_LTS-339933?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
@@ -18,7 +18,7 @@
 
 ## 📖 Sobre o Projeto
 
-Esta é uma API de nível de produção construída com Node.js e TypeScript. Ela demonstra uma arquitetura limpa e modular (inspirada em princípios de Clean Architecture/DDD) para lidar com fluxos de autenticação segura de usuários.
+API em Node.js e TypeScript que demonstra uma arquitetura limpa e modular (inspirada em princípios de Clean Architecture/DDD) para lidar com fluxos de autenticação segura de usuários.
 
 **Principais Funcionalidades:**
 - 🛡️ **Segurança JWT:** Fluxo completo de Access e Refresh tokens.
@@ -34,8 +34,8 @@ Esta é uma API de nível de produção construída com Node.js e TypeScript. El
 
 ```bash
 # 1. Clone o repositório
-git clone https://github.com/mayconlemosCloud/nodeAuth.git
-cd nodeAuth
+git clone https://github.com/mayconlemosCloud/lemos-lab-auth-jwt.git
+cd lemos-lab-auth-jwt
 
 # 2. Instale as dependências
 npm install
@@ -100,4 +100,6 @@ npm test
 | Testes | Jest + ts-jest + Supertest |
 | CI/CD | GitHub Actions |
 
+---
 
+<div align="center"><sub>Feito por <a href="https://github.com/mayconlemosCloud">Maycon Lemos</a></sub></div>
